@@ -1,0 +1,8 @@
+{
+  "name": "Babla Dutta Portfolio & E-Book Store",
+  "description": "Premium E-Book store and web development/digital marketing portfolio for Babla Dutta with interactive bKash and Nagad payment simulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
